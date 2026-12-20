@@ -11,6 +11,10 @@ Finance graduate exploring software, game design and financial modeling.
 **[Autonomous Brain MCP](https://github.com/Nahomhacks/autonomous-brain-mcp)** — A Python/FastMCP agent router with budget admission, usage accounting and automated tests.
 
 
+**[Project Pulse](https://github.com/Nahomhacks/project-pulse)** — A local-first Git workspace dashboard that surfaces recovery risks and review-first next steps.
+
+**[MOSAIC](https://github.com/Nahomhacks/mosaic-research)** — An early equity-research case system with an evidence ledger and read-only dashboard.
+
 ## Selected browser projects
 
 **[Wizard's Keep](https://github.com/Nahomhacks/wizard-keep)** — An HTML/CSS/JavaScript tower-defense prototype with wizard towers, waves and bosses.
