@@ -1,16 +1,15 @@
-## Hi there 👋
+# Nahom Tefera
 
-<!--
-**Nahomhacks/Nahomhacks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance graduate exploring software, game design and financial modeling.
 
-Here are some ideas to get you started:
+## In development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Iron Halo** — An in-progress browser boxing game. Its runtime snapshot is currently private while gameplay and multiplayer work continue.
+
+## Selected browser projects
+
+**[Wizard's Keep](https://github.com/Nahomhacks/wizard-keep)** — An HTML/CSS/JavaScript tower-defense prototype with wizard towers, waves and bosses.
+
+**[Stickman Brawl](https://github.com/Nahomhacks/stickman-brawl)** — A local two-player browser arena game with shared-keyboard controls, weapons and three arenas.
+
+Some projects use AI-assisted development. See individual READMEs for scope and any available attribution.
