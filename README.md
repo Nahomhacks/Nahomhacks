@@ -8,24 +8,16 @@ Finance graduate exploring software, game design and financial modeling.
 
 ## Selected software
 
-**[Autonomous Brain MCP](https://github.com/Nahomhacks/autonomous-brain-mcp)** — A Python/FastMCP agent router with budget admission, usage accounting and automated tests.
+**[Project Pulse](https://github.com/Nahomhacks/project-pulse)** — A local-first dashboard that finds Git work at risk of being lost and suggests review-first next steps. No dependencies to install.
 
-**[Project Pulse](https://github.com/Nahomhacks/project-pulse)** — A local-first Git workspace dashboard that surfaces recovery risks and review-first next steps.
+**[Autonomous Brain MCP](https://github.com/Nahomhacks/autonomous-brain-mcp)** — A Python/FastMCP agent router with budget admission, usage accounting and automated tests on Windows and Linux.
 
-**[MOSAIC](https://github.com/Nahomhacks/mosaic-research)** — An early equity-research case system with an evidence ledger and read-only dashboard.
+**[MOSAIC](https://github.com/Nahomhacks/mosaic-research)** — An early equity-research case system with an evidence ledger, exact decimal position sizing and a read-only dashboard.
 
-**[GMGN Runner Research](https://github.com/Nahomhacks/gmgn-runner-research)** — Read-only, point-in-time token research with archival collectors and tested backtests.
-
-**[GMGN Runner Lab](https://github.com/Nahomhacks/gmgn-runner-lab)** — Paper-only scanner with risk gates and an audit trail.
+**[GMGN Runner Research](https://github.com/Nahomhacks/gmgn-runner-research)** — A point-in-time data pipeline for studying token launches without look-ahead bias, with archival collectors and tested backtests. Read-only; it does not trade.
 
 **[Rocket League Offline RL](https://github.com/Nahomhacks/rocket-league-offline-rl)** — Parallel RocketSim PPO training and evaluation without online play.
 
-## Selected browser projects
-
-**[Grade Ward](https://github.com/Nahomhacks/grade-ward)** — Static career explorer with class paths and a 20-question assessment.
-
-**[Wizard's Keep](https://github.com/Nahomhacks/wizard-keep)** — An HTML/CSS/JavaScript tower-defense prototype with wizard towers, waves and bosses.
-
-**[Stickman Brawl](https://github.com/Nahomhacks/stickman-brawl)** — A local two-player browser arena game with shared-keyboard controls, weapons and three arenas.
+**[Grade Ward](https://github.com/Nahomhacks/grade-ward)** — A static career explorer with 308 careers, class paths from 6th grade through college and a 20-question assessment.
 
 Some projects use AI-assisted development. See individual READMEs for scope and any available attribution.
