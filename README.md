@@ -14,8 +14,6 @@ Finance graduate exploring software, game design and financial modeling.
 
 **[MOSAIC](https://github.com/Nahomhacks/mosaic-research)** — An early equity-research case system with an evidence ledger, exact decimal position sizing and a read-only dashboard.
 
-**[GMGN Runner Research](https://github.com/Nahomhacks/gmgn-runner-research)** — A point-in-time data pipeline for studying token launches without look-ahead bias, with credential-gated archival collectors and offline-tested backtest logic. Read-only; it does not trade.
-
 **[Rocket League Offline RL](https://github.com/Nahomhacks/rocket-league-offline-rl)** — Parallel RocketSim PPO training and evaluation without online play.
 
 **[Grade Ward](https://github.com/Nahomhacks/grade-ward)** — A static career explorer with 308 careers, class paths from 6th grade through college and a 20-question assessment.
